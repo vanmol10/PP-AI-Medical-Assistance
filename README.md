@@ -1,4 +1,4 @@
-# HealSmart: A Medical Assistant
+# Mediya: A Medical Assistant
 
   <br>
   <p align="center">
@@ -11,7 +11,7 @@ Welcome to HealSmart, an AI-powered medical assistant web app. The mission is to
 
 ## Web App Link
 
-**Click [here](https://heal-smart.vercel.app/) to visit the web app.**
+**Click [here](https://pp-ai-medical-assistance.vercel.app/) to visit the web app.**
 
 
 ## Key Features
