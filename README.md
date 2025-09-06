@@ -2,7 +2,7 @@
 
   <br>
   <p align="center">
-    <img src="screenshots/logo.png" alt="Heal Smart" width="170" height="80">
+    <img src="screenshots/logo2.png alt="Mediya" width="170" height="80">
   </p>
 
 
