@@ -38,7 +38,7 @@ function Home({ updateActive }) {
         <HeroSection>
           <div className='hero'>
             <div className='des'>
-            <h3>Heal Smart:</h3>
+            <h3>Mediya:</h3>
             <h1>Take Charge of Your Health, Mind & Body</h1>
             <p>Feeling under the weather and not sure what's wrong? Don't worry, HealSmart is here to be your friendly health detective!</p>
             </div>
